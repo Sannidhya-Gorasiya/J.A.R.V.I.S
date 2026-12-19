@@ -1,0 +1,13 @@
+# PyUp configuration — https://docs.pyup.io/docs/configuration
+branch: main
+update: all
+pin: True
+schedule: "every week"
+search: True
+requirements:
+  - requirements.txt:
+      update: all
+      pin: True
+  - requirements-optional.txt:
+      update: all
+      pin: True
