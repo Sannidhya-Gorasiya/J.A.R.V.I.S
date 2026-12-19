@@ -2,11 +2,11 @@
 #   .venv\Scripts\python -m pip install -r requirements-optional.txt
 
 # Kokoro TTS (pulls in torch, ~1 GB+) — requires Python <3.13, skipped on newer
-kokoro>=0.9; python_version < "3.13"
-torch
+kokoro==0.9.4; python_version < "3.13"
+torch==2.15.0
 
 # Vosk offline STT
-vosk
+vosk==0.3.45
 
 # Hand tracking (core/hands.py)
-mediapipe
+mediapipe==1.2.3
