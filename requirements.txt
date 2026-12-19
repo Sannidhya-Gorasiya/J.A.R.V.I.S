@@ -3,67 +3,67 @@
 # Heavy / engine-specific extras live in requirements-optional.txt
 
 # ── UI & LLM ──────────────────────────────────────────────
-PyQt6==6.12.1
-google-genai==3.6.1
-google-auth==2.63.1
-google-auth-oauthlib==1.5.0
-grpcio==1.85.3
-mcp==2.3.0
-google-assistant-grpc==0.3.0   # Google Home control (mcp_servers/google_home)
+PyQt6
+google-genai
+google-auth
+google-auth-oauthlib
+grpcio
+mcp
+google-assistant-grpc   # Google Home control (mcp_servers/google_home)
 
 # ── Dashboard server ──────────────────────────────────────
-fastapi==0.165.0
-uvicorn[standard]==0.54.0
-python-multipart==0.0.34
-cryptography==50.0.2
-qrcode[pil]==8.2
+fastapi
+uvicorn[standard]
+python-multipart
+cryptography
+qrcode[pil]
 
 # ── Core ──────────────────────────────────────────────────
-psutil==7.2.2
-pillow==13.0.0
-numpy==2.5.5
-requests==2.34.2
-beautifulsoup4==4.15.0
-ddgs==9.16.1
-duckduckgo-search==8.1.1
-pyautogui==0.9.54
-pyperclip==1.11.0
-pygetwindow==0.0.9
-mss==10.2.0
-opencv-python==5.1.0.95
-send2trash==2.2.0
-plyer==2.1.0
+psutil
+pillow
+numpy
+requests
+beautifulsoup4
+ddgs
+duckduckgo-search
+pyautogui
+pyperclip
+pygetwindow
+mss
+opencv-python
+send2trash
+plyer
 
 # ── Audio / speech (default engines: whisper + edge-tts) ──
-sounddevice==0.5.6
-soundfile==0.14.0
-miniaudio==1.73
-pydub==0.25.1
-audioop-lts==0.2.2; python_version >= "3.13"   # pydub needs audioop, removed from stdlib in 3.13
-faster-whisper==1.2.1
-edge-tts==7.3.1
+sounddevice
+soundfile
+miniaudio
+pydub
+audioop-lts; python_version >= "3.13"   # pydub needs audioop, removed from stdlib in 3.13
+faster-whisper
+edge-tts
 
 # ── Documents & media ─────────────────────────────────────
-python-pptx==1.0.2
-python-docx==1.2.0
-pdfplumber==0.11.11
-pypdf==7.4.1
-pandas==3.1.1
-openpyxl==3.1.5
-youtube-transcript-api==1.2.5
+python-pptx
+python-docx
+pdfplumber
+PyPDF2
+pandas
+openpyxl
+youtube-transcript-api
 
 # ── Browser automation (then run: python -m playwright install chromium)
-playwright==1.65.2
+playwright
 
 # ── Hardware monitoring ───────────────────────────────────
-nvidia-ml-py==13.615.71
+nvidia-ml-py
 
 # ── Windows-only ──────────────────────────────────────────
-pywin32==312; sys_platform == "win32"
-comtypes==1.5.0; sys_platform == "win32"
-pycaw==20260927; sys_platform == "win32"
-pywinauto==0.6.9; sys_platform == "win32"
-wmi==1.5.1; sys_platform == "win32"
+pywin32; sys_platform == "win32"
+comtypes; sys_platform == "win32"
+pycaw; sys_platform == "win32"
+pywinauto; sys_platform == "win32"
+wmi; sys_platform == "win32"
 
 # TV control (actions/tv_control.py): Google TV remote protocol
-androidtvremote2==0.3.3
+androidtvremote2
