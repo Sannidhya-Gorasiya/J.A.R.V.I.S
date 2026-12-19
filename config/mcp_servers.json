@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "google_home": {
+            "command": "project-python",
+            "args": ["mcp_servers/google_home/server.py"]
+        }
+    }
+}

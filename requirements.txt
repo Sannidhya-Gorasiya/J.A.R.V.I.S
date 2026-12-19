@@ -1,0 +1,69 @@
+# J.A.R.V.I.S — Python dependencies (Python 3.13 recommended)
+# Install:  .venv\Scripts\python -m pip install -r requirements.txt
+# Heavy / engine-specific extras live in requirements-optional.txt
+
+# ── UI & LLM ──────────────────────────────────────────────
+PyQt6
+google-genai
+google-auth
+google-auth-oauthlib
+grpcio
+mcp
+google-assistant-grpc   # Google Home control (mcp_servers/google_home)
+
+# ── Dashboard server ──────────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart
+cryptography
+qrcode[pil]
+
+# ── Core ──────────────────────────────────────────────────
+psutil
+pillow
+numpy
+requests
+beautifulsoup4
+ddgs
+duckduckgo-search
+pyautogui
+pyperclip
+pygetwindow
+mss
+opencv-python
+send2trash
+plyer
+
+# ── Audio / speech (default engines: whisper + edge-tts) ──
+sounddevice
+soundfile
+miniaudio
+pydub
+audioop-lts; python_version >= "3.13"   # pydub needs audioop, removed from stdlib in 3.13
+faster-whisper
+edge-tts
+
+# ── Documents & media ─────────────────────────────────────
+python-pptx
+python-docx
+pdfplumber
+PyPDF2
+pandas
+openpyxl
+youtube-transcript-api
+
+# ── Browser automation (then run: python -m playwright install chromium)
+playwright
+
+# ── Hardware monitoring ───────────────────────────────────
+nvidia-ml-py
+
+# ── Windows-only ──────────────────────────────────────────
+pywin32; sys_platform == "win32"
+comtypes; sys_platform == "win32"
+pycaw; sys_platform == "win32"
+pywinauto; sys_platform == "win32"
+wmi; sys_platform == "win32"
+
+# TV control (actions/tv_control.py): Google TV remote protocol
+androidtvremote2
